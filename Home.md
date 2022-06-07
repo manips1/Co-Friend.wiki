@@ -8,7 +8,7 @@ Co-Friend is Coding + Friend which means a coding beginner's friend. Co-Friend w
 * 2022.05.25 - Technologies and Algorithms Final Selection
 
 # System
-![image](https://user-images.githubusercontent.com/89434656/172292748-3dc0c1df-5645-468c-b70b-64e6eb1fc80d.png){: width="100" height="100"}
+![image](https://user-images.githubusercontent.com/89434656/172292748-3dc0c1df-5645-468c-b70b-64e6eb1fc80d.png)
 
 
 # Technologies
