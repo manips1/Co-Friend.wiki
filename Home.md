@@ -37,6 +37,6 @@ Co-Friend is Coding + Friend which means a coding beginner's friend. Co-Friend w
 # Team members
 * 김기홍: https://github.com/CodingNiceTry
 * 서지원: https://github.com/manips1
-* 송민환: 
+* 송민환: https://github.com/MinHwan97
 * 김원종: https://github.com/kwjdnjs
 
