@@ -2,6 +2,10 @@
 Co-Friend is Coding + Friend which means a coding beginner's friend. Co-Friend will be a Coding Practice Service for Beginners.
 
 # History
+* 2022.03 ~ 05 - Project Topic Discussion
+* 2022.05.12 - Project Topic Final Selection
+* 2022.05.14 - API First test
+* 2022.05.25 - Technologies and Algorithms Final Selection
 
 # Technologies
 ## Problem generation
