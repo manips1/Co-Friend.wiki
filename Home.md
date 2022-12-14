@@ -10,7 +10,7 @@ Co-Friend is Coding + Friend which means a coding beginner's friend. Co-Friend w
 * 2022.09 ~ 12 - Developing Front-End and Problem generation technologies
 
 # System
-![image](https://user-images.githubusercontent.com/89434656/172292748-3dc0c1df-5645-468c-b70b-64e6eb1fc80d.png)
+![System](https://user-images.githubusercontent.com/104685108/207509229-85274565-bbad-4c31-9a56-60e0efd75a18.PNG)
 
 
 # Technologies
