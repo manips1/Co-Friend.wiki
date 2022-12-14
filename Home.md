@@ -6,6 +6,8 @@ Co-Friend is Coding + Friend which means a coding beginner's friend. Co-Friend w
 * 2022.05.12 - Project Topic Final Selection
 * 2022.05.14 - API First test
 * 2022.05.25 - Technologies and Algorithms Final Selection
+* 2022.06 ~ 08 - The study of technology
+* 2022.09 ~ 12 - Developing Front-End and Problem generation technologies
 
 # System
 ![image](https://user-images.githubusercontent.com/89434656/172292748-3dc0c1df-5645-468c-b70b-64e6eb1fc80d.png)
@@ -15,6 +17,10 @@ Co-Friend is Coding + Friend which means a coding beginner's friend. Co-Friend w
 ## Problem generation
 * TF-IDF
 * RNN/LSTM
+
+--- change one's technique ---
+
+* GPT-3 Fine Tuning
 
 ## Auto Grading
 * Codex API
