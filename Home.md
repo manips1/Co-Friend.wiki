@@ -39,6 +39,7 @@ Co-Friend is Coding + Friend which means a coding beginner's friend. Co-Friend w
 
 **API**
 * OpenAI Codex: https://openai.com/blog/openai-codex/, https://github.com/openai/
+* OpenAI GPT-3: https://beta.openai.com/docs/models/gpt-3
 
 # Team members
 * 김기홍: https://github.com/CodingNiceTry
