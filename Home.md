@@ -8,7 +8,7 @@ Co-Friend is Coding + Friend which means a coding beginner's friend. Co-Friend w
 * 2022.05.25 - Technologies and Algorithms Final Selection
 * 2022.06 ~ 08 - The study of technology
 * 2022.09 ~ 12 - Developing Front-End and Problem generation technologies
-* 2023.01 ~ 06 - Developing Front-End and adding chatGPT
+* 2023.01 ~ 06 - Developing Front-End and Problem grading system
 
 # System
 ![System](https://user-images.githubusercontent.com/104685108/207509229-85274565-bbad-4c31-9a56-60e0efd75a18.PNG)
