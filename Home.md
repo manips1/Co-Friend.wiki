@@ -8,6 +8,7 @@ Co-Friend is Coding + Friend which means a coding beginner's friend. Co-Friend w
 * 2022.05.25 - Technologies and Algorithms Final Selection
 * 2022.06 ~ 08 - The study of technology
 * 2022.09 ~ 12 - Developing Front-End and Problem generation technologies
+* 2023.01 ~ 06 - Developing Front-End and adding chatGPT
 
 # System
 ![System](https://user-images.githubusercontent.com/104685108/207509229-85274565-bbad-4c31-9a56-60e0efd75a18.PNG)
@@ -21,25 +22,30 @@ Co-Friend is Coding + Friend which means a coding beginner's friend. Co-Friend w
 --- change one's technique ---
 
 * GPT-3 Fine Tuning
+* chatGPT
 
 ## Auto Grading
 * Codex API
-* Jaro-Winkler distance
+* chatGPT
 
 # Libraries,  Frameworks and APIs
-
-**Machine learning / Deep learning**
-* scikit-learn: https://scikit-learn.org/stable/, https://github.com/scikit-learn
-* TensorFlow: https://www.tensorflow.org/, https://github.com/tensorflow
-* Keras: https://keras.io/, https://github.com/keras-team
+**OpenAI API**
+* https://github.com/openai/
+* GPT-3(Fine-Tuning): https://platform.openai.com/docs/guides/fine-tuning
+* Codex: https://openai.com/blog/openai-codex/
+* ChatGPT: https://openai.com/chatgpt
 
 **Web**
 * Django: https://www.djangoproject.com/, https://github.com/django
 * Bootstrap: https://getbootstrap.com/, https://github.com/twbs
 
-**API**
-* OpenAI Codex: https://openai.com/blog/openai-codex/, https://github.com/openai/
-* OpenAI GPT-3: https://beta.openai.com/docs/models/gpt-3
+**Social Login**
+* django-allauth: https://github.com/pennersr/django-allauth
+* Google, Facebook, Naver, Kakao
+
+**Other APIs**
+* Judge0 IDE: https://ide.judge0.com/, https://github.com/judge0/ide
+* CodeX: https://codex.jaagrav.in/, https://github.com/Jaagrav/CodeX-API
 
 # Team members
 * 김기홍: https://github.com/CodingNiceTry
