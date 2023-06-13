@@ -11,8 +11,7 @@ Co-Friend is Coding + Friend which means a coding beginner's friend. Co-Friend w
 * 2023.01 ~ 06 - Developing Front-End and Problem grading system
 
 # System
-![System](https://user-images.githubusercontent.com/104685108/207509229-85274565-bbad-4c31-9a56-60e0efd75a18.PNG)
-
+![System](https://github.com/manips1/Co-Friend/assets/89434656/b3f19122-ee2e-4367-b0d9-ba782aa100bc)
 
 # Technologies
 ## Problem generation
